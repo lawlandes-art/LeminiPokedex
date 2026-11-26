@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Pokedex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Le Mini Pokedex</h1>
+
+    <div class="recherche">
+        <input type="number" id="pokemonId" placeholder="Choisissez un Pokémon (1-893)" min="1" max="893">
+
+        <button id="btnChercher">Chercher</button>
+    </div>
+
+    <!--Pr recevoir données de API par javascript-->
+    <div id="cartePokemon">
+
+        <h2 id="nomPokemon"></h2>
+        <div class="barreCapture">
+            <p>Taux de Capture : <span id="capture"></span></p>
+        </div>
+        <p class="familleTexte">Famille : <span id="famille"></span></p>
+
+        <div class="contenu">
+            <div class="texte">
+                <p id="description"></p>
+            </div>
+            <div class="imagePokemon">
+
+                <img id="imagePokemon" src="" alt="">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
